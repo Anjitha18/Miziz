@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miziz</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  <div class="logo">Miziz's</div>
+  <!--<img src="images/1000197544.jpg" alt="Logo" class="logo">-->
+  <!-- <div class="logo-text"><img src="images/1000197544.png" alt="Logo design"></div>-->
+  <div class="right-icons">
+    <span class="wishlist-icon" onclick="goWishlistPage()">🛒 <span id="count">0</span></span>
+    <span onclick="goContact()">📞</span>
+  </div>
+</header>
+
+<!-- SIDE MENU -->
+<div id="sideMenu" class="side-menu">
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+  <a href="#About">About Us</a>
+  <a href="#Shipping">Shipping Policy</a>
+  <a href="#Refund">Refund Policy</a>
+  <a href="#FAQs">FAQs</a>
+  <a href="#Privacy">Privacy Policy</a>
+  <a href="#Terms">Terms Of Service</a>
+</div>
+
+<!-- HOME / NEW ARRIVALS -->
+<section id="home">
+  <h2>Featured Product</h2>
+  <div class="slider">
+    <div class="slides">
+        <img src="images/1000211598.jpg" alt="New Arrival 5">
+     <!-- <img src="images/1000211586.jpg" alt="New Arrival 1">
+      <img src="images/1000211589.jpg" alt="New Arrival 2">
+      <img src="images/1000211592.jpg" alt="New Arrival 3">
+      <img src="images/1000211595.jpg" alt="New Arrival 4">
+      <img src="images/1000211601.jpg" alt="New Arrival 6">
+      <img src="images/1000211604.jpg" alt="New Arrival 7">
+      <img src="images/1000211607.jpg" alt="New Arrival 7">-->
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Products</h2>
+  <div class="product-container" id="productContainer"></div>
+
+  <!-- View More button -->
+  <div style="text-align:center; margin-top: 20px;">
+    <button id="viewMoreBtn">View More</button>
+  </div>
+</section>
+<!--<section id="logo-quote">
+  <div><img src="images/1000197544.jpg" alt="Logo" class="logo-last"></div>
+  <div><p><b>Everyday Elegance</b></p></div>
+</section>-->
+<!--<section class="policy-list">
+
+  <h3 onclick="openPage('shipping')">Shipping Policy</h2>
+  <h3 onclick="openPage('refund')">Refund Policy</h2>
+  <h3 onclick="openPage('faq')">FAQs</h2>
+  <h3 onclick="openPage('about')">About Us</h2>
+  <h3 onclick="openPage('contact')">Contact Us</h2>
+  <h3 onclick="openPage('privacy')">Privacy Policy</h2>
+  <h3 onclick="openPage('terms')">Terms of Service</h2>
+
+</section>-->
+<section id="policies" class="policies">
+  <h2 id="About">About Us</h2>
+  <p>Kayaara is a celebration of individuality, elegance and everyday beauty.</p>
+  <p>We curate timeless jewellery that blends tradition with modern charm—pieces made to elevate your everyday moments as well as your cherished occasions.</p>
+  <p>Each design reflects our belief in quality, authenticity and thoughtful craftsmanship.</p>
+
+  <h2 id="Shipping">Shipping Policy</h2>
+  <p>We offer secure and reliable shipping across India.</p>
+  <ul>
+    <li>Orders are processed within 3-7 business days.</li>
+    <li>Delivery timelines vary based on your location.</li>
+    <li>You will receive tracking details once your order is dispatched.</li>
+  </ul>
+  <p>We work with trusted delivery partners to ensure your Kayaara jewels reach you safely.</p>
+
+
+  <h2 id="Refund">Refund Policy</h2>
+  <p>Your satisfaction matters to us.</p>
+  <p>If you receive a defective, damaged or incorrect product, you may request a return or exchange within 24 hours of delivery.</p>
+  <p>There should be an opening video for damage claim. Items must be unused and in original packaging.</p>
+  <p>Please note that personalised, hygiene-based and discounted items are not eligible for returns.</p>
+  <p>For assistance, contact our support team.</p>
+
+
+  <h2 id="FAQs">FAQs</h2>
+  <p>Have questions? We’ve answered the most common queries related to orders, shipping, jewellery care, payments and more. If you still need help, we’re always here to assist you personally.</p>
+
+ 
+
+  
+
+ 
+
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you!</p>
+  <p>Whether you need help with your order, styling guidance or general queries, our team is ready to assist.</p>
+  <p>Reach out to us via email, WhatsApp or our website’s contact form.</p>
+
+
+  <h2 id="contact">Contact Information</h2>
+  <p>📞 Phone: +91 9633033305</p>
+  <p>📧 Email: miziz@gmail.com</p>
+   <p>📷 Instagram: <a href="https://www.instagram.com/miziz_taste?igsh=MTBtazF0NHNxbDE1MA%3D%3D">View My Page</a></p>
+
+ 
+
+  <h2 id="Privacy">Privacy Policy</h2>
+  <p>We respect your privacy. Your personal information is used only to process orders, enhance user experience and provide customer support.</p>
+  <p>Kayaara never shares your data with third parties without consent.</p>
+
+ 
+
+  <h2 id="Terms">Terms of Service</h2>
+  <p>By using our website, you agree to follow our terms related to orders, payments, returns, and website usage.</p>
+  <p>These terms ensure transparency and smooth service for all our customers.</p>
+
+</section>
+<!-- CONTACT -->
+ <!--
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone: +91 8262997357</p>
+  <p>📧 Email: bykayaara@email.com</p>
+  <p>📷 Instagram: <a href="https://www.instagram.com/bykayaara?igsh=MTY1dHM5Zmp1eGhsMA%3D%3D">View My Page</a></p>
+
+</section>
+-->
+
+<!-- WISHLIST POPUP -->
+<div id="wishlistBox">
+  <h3>Your Wishlist</h3>
+  <ul id="wishlistItems"></ul>
+</div>
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-links">
+
+        <a href="about.html">About</a>
+
+        
+
+        <a href="policies.html#refund">
+            Refund
+        </a>
+
+  
+
+        <a href="policies.html#terms">
+            Terms
+        </a>
+
+    </div>
+
+    <p>
+        © 2026 Miziz's Pickles
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
